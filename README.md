@@ -1,4 +1,4 @@
-# 🎯 Customer Retention System
+# Customer Retention System
 
 ## Theme: *Data Analytics & Insights — Decision Models, Churn Prediction, Customer Segmentation*
 
@@ -28,7 +28,7 @@ The app auto-generates a synthetic Telco-like dataset (7,043 customers) on first
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 smartretain/
@@ -74,7 +74,7 @@ smartretain/
 
 ---
 
-## 🎯 Key Points
+## Key Points
 
 1. **SHAP Explainability** — Not just "will they churn?" but *why* (e.g., "Month-to-month contract adds 0.42 churn risk")
 2. **ROI Simulator** — Drag the budget slider and watch revenue-saved update live
@@ -84,7 +84,7 @@ smartretain/
 
 ---
 
-## 📊 Dataset
+## Dataset
 
 Uses a synthetically generated Telco-like dataset with realistic churn dynamics:
 - Month-to-month contracts → higher churn probability
@@ -94,7 +94,7 @@ Uses a synthetically generated Telco-like dataset with realistic churn dynamics:
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 - **Python 3.10+**
 - **Streamlit** — UI + dashboard
